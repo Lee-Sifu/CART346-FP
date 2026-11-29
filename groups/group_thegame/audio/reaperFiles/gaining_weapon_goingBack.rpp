@@ -1,0 +1,2039 @@
+<REAPER_PROJECT 0.1 "7.86/win64" 1795985875 0
+  <NOTES 0 2
+  >
+  RIPPLE 0 0
+  GROUPOVERRIDE 0 0 0 0
+  AUTOXFADE 129
+  ENVATTACH 3
+  POOLEDENVATTACH 0
+  TCPUIFLAGS 0
+  MIXERUIFLAGS 11 48 0
+  ENVFADESZ10 40
+  PEAKGAIN 1
+  FEEDBACK 0
+  PANLAW 1
+  PROJOFFS 0 0 0
+  MAXPROJLEN 0 0
+  GRID 3455 8 1 8 1 0 0 0
+  TIMEMODE 1 5 -1 30 0 0 -1 0
+  VIDEO_CONFIG 0 0 65792
+  PANMODE 3
+  PANLAWFLAGS 3
+  CURSOR 38.64963588033925
+  ZOOM 12.85911208940573 451 0
+  VZOOMEX 6 188
+  USE_REC_CFG 0
+  RECMODE 1
+  SMPTESYNC 0 30 100 40 1000 300 0 0 1 0 0
+  LOOP 0
+  LOOPGRAN 0 4
+  RECORD_PATH "Media" ""
+  <RECORD_CFG
+    ZXZhdxgAAQ==
+  >
+  <APPLYFX_CFG
+  >
+  RENDER_FILE "C:\Users\Howsl\OneDrive\Documents\REAPER Media\!_sounds346\final_sounds\C11KilltheMonster.wav"
+  RENDER_FMT 0 2 44100
+  RENDER_1X 0 0
+  RENDER_RANGE 1 0 0 0 1000
+  RENDER_RESAMPLE 3 0 1
+  RENDER_ADDTOPROJ 0
+  RENDER_STEMS 0
+  RENDER_DITHER 0
+  RENDER_NORMALIZE 321 0.141254 0.891251 0 0 1 1
+  RENDER_TRIM 0.000001 0.000001 0 0
+  TIMELOCKMODE 1
+  TEMPOENVLOCKMODE 1
+  ITEMMIX 1
+  DEFPITCHMODE 589824 0
+  TAKELANE 1
+  SAMPLERATE 44100 0 0
+  <RENDER_CFG
+    ZXZhdxAAAQ==
+  >
+  LOCK 1
+  <METRONOME 6 2
+    VOL 0.25 0.125
+    BEATLEN 4
+    FREQ 1760 880 1
+    SAMPLES "" "" "" ""
+    SPLIGNORE 0 0
+    SPLDEF 2 660 "" 0 ""
+    SPLDEF 3 440 "" 0 ""
+    PATTERN 0 169
+    PATTERNSTR ABBB
+    MULT 1
+  >
+  GLOBAL_AUTO -1
+  TEMPO 120 4 4 0
+  PLAYRATE 1 0 0.25 4
+  SELECTION 0 0
+  SELECTION2 0 0
+  MASTERAUTOMODE 0
+  MASTERTRACKHEIGHT 0 0
+  MASTERPEAKCOL 16576
+  MASTERMUTESOLO 0
+  MASTERTRACKVIEW 0 0.6667 0.5 0.5 0 0 0 0 0 0 0 0 0 0 1
+  MASTERHWOUT 0 0 1 0 0 0 0 -1
+  MASTER_NCH 2 2
+  MASTER_VOLUME 1 0 -1 -1 1
+  MASTER_PANMODE 3
+  MASTER_PANLAWFLAGS 3
+  MASTER_FX 1
+  MASTER_TRACKID {FB8A3E0D-1FDE-4441-BF45-2086F17BEC3A}
+  MASTER_SEL 0
+  <MASTERPLAYSPEEDENV
+    EGUID {177C26AC-C6BD-4682-8F93-CEDDCDD6DE12}
+    ACT 0 -1
+    VIS 0 1 1
+    LANEHEIGHT 0 0
+    ARM 0
+    DEFSHAPE 0 -1 -1
+  >
+  <TEMPOENVEX
+    EGUID {A39B41F8-EE0E-4F88-B74E-3EA5D3F1DE94}
+    ACT 1 -1
+    VIS 1 0 1
+    LANEHEIGHT 0 0
+    ARM 0
+    DEFSHAPE 1 -1 -1
+  >
+  RULERHEIGHT 86 86
+  RULERLANE 1 4 "" 0 -1 0
+  RULERLANE 2 8 "" 0 -1 0
+  <PROJBAY
+  >
+  <TRACK {FCFA7029-E344-4DC9-A65D-891A85E61AF1}
+    NAME 759458__akridiy__a-single-scream-of-a-young-male
+    PEAKCOL 16576
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    LANEREC -1 -1 -1 0
+    SEL 0
+    REC 0 0 1 0 0 0 0 0
+    VU 64
+    TRACKHEIGHT 0 0 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {FCFA7029-E344-4DC9-A65D-891A85E61AF1}
+    PERF 0
+    MIDIOUT -1 -1
+    MAINSEND 1 0
+    <FXCHAIN
+      WNDRECT 1032 258 734 521
+      SHOW 0
+      LASTSEL 1
+      DOCKED 0
+      BYPASS 0 0 0
+      <VST "VST: ReaVerbate (Cockos)" reaverbate.dll 0 "" 1920361016<56535472766238726561766572626174> ""
+        OGJ2cu9e7f4CAAAAAQAAAAAAAAACAAAAAAAAAAIAAAABAAAAAAAAAAIAAAAAAAAAKAAAAAAAAAAAABAA
+        776t3g3wrd4AAIA/AACAP3QkOz8AAAA/AAAAPwAAAAC28309tvP9PA==
+        AFByb2dyYW0gMQAQAAAA
+      >
+      MULTIFXLINK 0
+      FLOATPOS 0 0 0 0
+      FXID {011ACE58-F980-48FD-940E-9FC229BBA581}
+      WAK 0 0
+      BYPASS 0 0 0
+      <VST "VST: ReaPitch (Cockos)" reapitch.dll 0 "" 1919250531<56535472657063726561706974636800> ""
+        Y3Blcu5e7f4CAAAAAQAAAAAAAAACAAAAAAAAAAIAAAABAAAAAAAAAAIAAAAAAAAATAAAAAEAAAAAABAA
+        AAAAAP////8BAAAALAAAAAIAAAAAAAAAAACAPwAAAAAAAAAAAACAP4tsZz43iYE+HVokP3sUrj7wpyY/XropPzEI7D4AAIA/AAAAPw==
+        AFByb2dyYW0gMQAQAAAA
+      >
+      MULTIFXLINK 0
+      FLOATPOS 0 0 0 0
+      FXID {07636E8E-33D1-454E-A2D1-43B1C8E2812B}
+      WAK 0 0
+    >
+    <ITEM
+      POSITION 89.31903310950844
+      SNAPOFFS 0
+      LENGTH 3.73260770975055
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0 1 0 0 1 0 0
+      FADEOUT 1 0 0 1 0 0 0 1 0 0 1 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {41F56F6A-6AEA-4180-8314-BE70F674BE01}
+      IID 241
+      NAME 759458__akridiy__a-single-scream-of-a-young-male.wav
+      VOLPAN 1 0 0.707946 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {70848267-593A-4E06-8B79-4E5DF53DA591}
+      <SOURCE WAVE
+        FILE "C:\Users\Howsl\OneDrive\Documents\GitHub\CART346-OSaD\C10\scream\759458__akridiy__a-single-scream-of-a-young-male.wav"
+      >
+    >
+  >
+  <TRACK {5977C9D2-5F05-4EB7-B036-5149F1194303}
+    NAME 485802__grez1__scream14
+    PEAKCOL 16576
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    LANEREC -1 -1 -1 0
+    SEL 0
+    REC 0 0 1 0 0 0 0 0
+    VU 64
+    TRACKHEIGHT 0 0 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {5977C9D2-5F05-4EB7-B036-5149F1194303}
+    PERF 0
+    MIDIOUT -1 -1
+    MAINSEND 1 0
+    <FXCHAIN
+      WNDRECT 1064 290 734 521
+      SHOW 0
+      LASTSEL 1
+      DOCKED 0
+      BYPASS 0 0 0
+      <VST "VST: ReaVerbate (Cockos)" reaverbate.dll 0 "" 1920361016<56535472766238726561766572626174> ""
+        OGJ2cu9e7f4CAAAAAQAAAAAAAAACAAAAAAAAAAIAAAABAAAAAAAAAAIAAAAAAAAAKAAAAAAAAAAAABAA
+        776t3g3wrd4AAIA/AACAP3QkOz8AAAA/AAAAPwAAAAC28309tvP9PA==
+        AFByb2dyYW0gMQAQAAAA
+      >
+      MULTIFXLINK 0
+      FLOATPOS 0 0 0 0
+      FXID {D7473EC0-38C0-4882-9DB6-1BC7A605B790}
+      WAK 0 0
+      BYPASS 0 0 0
+      <VST "VST: ReaPitch (Cockos)" reapitch.dll 0 "" 1919250531<56535472657063726561706974636800> ""
+        Y3Blcu5e7f4CAAAAAQAAAAAAAAACAAAAAAAAAAIAAAABAAAAAAAAAAIAAAAAAAAATAAAAAEAAAAAABAA
+        AAAAAP////8BAAAALAAAAAIAAAAAAAAAAACAPwAAAAAAAAAAAACAP4tsZz43iYE+NV66PnsUrj7+1Pg+aJENP7bzvT4AAIA/AAAAPw==
+        AFByb2dyYW0gMQAQAAAA
+      >
+      MULTIFXLINK 0
+      FLOATPOS 0 0 0 0
+      FXID {B0DCA74C-7998-4F66-B98E-D5FA624A1632}
+      WAK 0 0
+    >
+    <ITEM
+      POSITION 89.31903310950844
+      SNAPOFFS 0
+      LENGTH 4.09535147392288
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0 1 0 0 1 0 0
+      FADEOUT 1 0 0 1 0 0 0 1 0 0 1 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {69CB9C09-450A-415E-AE3D-FFCC568EFD79}
+      IID 242
+      NAME 485802__grez1__scream14.mp3
+      VOLPAN 1 0 0.668344 -1
+      SOFFS 0.27
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {B2BBEC9F-B545-4950-B6C0-C07261B71342}
+      <SOURCE MP3
+        FILE "C:\Users\Howsl\OneDrive\Documents\GitHub\CART346-OSaD\C10\scream\485802__grez1__scream14.mp3" 1
+      >
+    >
+  >
+  <TRACK {F68D3FA1-AEB7-4D57-B2DB-80F1295F1493}
+    NAME ""
+    PEAKCOL 16576
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    SEL 0
+    REC 0 0 1 0 0 0 0 0
+    VU 64
+    TRACKHEIGHT 0 0 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {F68D3FA1-AEB7-4D57-B2DB-80F1295F1493}
+    PERF 0
+    MIDIOUT -1 -1
+    MAINSEND 1 0
+    <ITEM
+      POSITION 93.21248052624725
+      SNAPOFFS 0
+      LENGTH 8.9826451275845
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0.01 0 1 0 0 0 1 0 0 1 0 0
+      FADEOUT 1.1 4.4103799194862 3.51299715092877 1 1 0 0 1 0 0 1 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {BDF5209E-5CDF-466A-9398-961D599365BB}
+      IID 507
+      NAME "827131__artninja__custom_monster_footstep_charging_sounds_09122025 (1).wav"
+      VOLPAN 1 0 0.316228 -1
+      SOFFS 6.67486054134974
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {D28690D9-233C-4D82-A40F-DDF1DF115ACE}
+      <SOURCE WAVE
+        FILE "!_sounds346\Media\827131__artninja__custom_monster_footstep_charging_sounds_09122025 (1).wav"
+      >
+      <EXT
+        ORIGINAL_FILENAME "C:\Users\Howsl\OneDrive\Documents\GitHub\CART346-OSaD\C10\footsteps\827131__artninja__custom_monster_footstep_charging_sounds_09122025 (1).wav"
+      >
+    >
+    <ITEM
+      POSITION 98.68212850281708
+      SNAPOFFS 0
+      LENGTH 6.31687884558038
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1.1 0 1.6022201143739 1 1 0 0 1 0 0 1 0 0
+      FADEOUT 1.1 4.71465873120648 1.62363304909354 3 1 0 0.78645 0 0.770023 0 1 0 0
+      FADE_NEW_PARAMETERS
+      MUTE 0 0
+      SEL 0
+      IGUID {0C457684-4ECF-4C58-AE05-A0ADDA238151}
+      IID 507
+      NAME "827131__artninja__custom_monster_footstep_charging_sounds_09122025 (1).wav"
+      VOLPAN 1 0 0.316228 -1
+      SOFFS 6.3168788455804
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {E552F016-937A-4583-B125-C7644AEBBE6C}
+      <SOURCE WAVE
+        FILE "!_sounds346\Media\827131__artninja__custom_monster_footstep_charging_sounds_09122025 (1).wav"
+      >
+      <EXT
+        ORIGINAL_FILENAME "C:\Users\Howsl\OneDrive\Documents\GitHub\CART346-OSaD\C10\footsteps\827131__artninja__custom_monster_footstep_charging_sounds_09122025 (1).wav"
+      >
+    >
+    <ITEM
+      POSITION 103.37537429930391
+      SNAPOFFS 0
+      LENGTH 8.98264512758448
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1.1 0.01 1.62363304909354 1 1 0 0 1 0 0 1 0 0
+      FADEOUT 1.1 4.41037991948619 3.51299715092877 1 1 0 0 1 0 0 1 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {1BEB6A25-DC2A-42EC-BD79-8B188260A97C}
+      IID 507
+      NAME "827131__artninja__custom_monster_footstep_charging_sounds_09122025 (1).wav"
+      VOLPAN 1 0 0.316228 -1
+      SOFFS 6.67486054134974
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {5C039DFE-9F26-4E13-AAF3-D98C8F33CADB}
+      <SOURCE WAVE
+        FILE "!_sounds346\Media\827131__artninja__custom_monster_footstep_charging_sounds_09122025 (1).wav"
+      >
+      <EXT
+        ORIGINAL_FILENAME "C:\Users\Howsl\OneDrive\Documents\GitHub\CART346-OSaD\C10\footsteps\827131__artninja__custom_monster_footstep_charging_sounds_09122025 (1).wav"
+      >
+    >
+    <ITEM
+      POSITION 108.84502227587375
+      SNAPOFFS 0
+      LENGTH 6.31687884558036
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1.1 0 1.6022201143739 1 1 0 0 1 0 0 1 0 0
+      FADEOUT 0 4.71465873120644 0 0 0 0 0 1 0 0 1 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {26380936-A52A-4AEC-A153-B00F25B98B61}
+      IID 507
+      NAME "827131__artninja__custom_monster_footstep_charging_sounds_09122025 (1).wav"
+      VOLPAN 1 0 0.316228 -1
+      SOFFS 6.3168788455804
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {CCAA49DB-89B2-4C15-9FF2-EB6A0F40E366}
+      <SOURCE WAVE
+        FILE "!_sounds346\Media\827131__artninja__custom_monster_footstep_charging_sounds_09122025 (1).wav"
+      >
+      <EXT
+        ORIGINAL_FILENAME "C:\Users\Howsl\OneDrive\Documents\GitHub\CART346-OSaD\C10\footsteps\827131__artninja__custom_monster_footstep_charging_sounds_09122025 (1).wav"
+      >
+    >
+  >
+  <TRACK {44A3563B-3041-42C8-95AD-C56D6B97E284}
+    NAME ""
+    PEAKCOL 16576
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    SEL 0
+    REC 0 0 1 0 0 0 0 0
+    VU 64
+    TRACKHEIGHT 0 0 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {44A3563B-3041-42C8-95AD-C56D6B97E284}
+    PERF 0
+    MIDIOUT -1 -1
+    MAINSEND 1 0
+    <ITEM
+      POSITION 0
+      SNAPOFFS 0
+      LENGTH 4.96380270441769
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1.1 0 1.05796736419101 1 1 0 0 1 0 0 1 0 0
+      FADEOUT 1.1 1.79898893439849 0.84221175539662 3 1 0 0.693571 0 0.67 0 1 0 0
+      FADE_NEW_PARAMETERS
+      MUTE 0 0
+      SEL 0
+      IGUID {BBA4B699-E538-488E-8F2D-8209BD514600}
+      IID 306
+      NAME 848786__swifty433__heavybreath-03.wav
+      VOLPAN 1 0 2.153066 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {E22241B2-3A0B-457A-B4CC-9BC1A5B0CC98}
+      <SOURCE WAVE
+        FILE "C:\Users\Howsl\OneDrive\Documents\GitHub\CART346-OSaD\C10\various_sounds\848786__swifty433__heavybreath-03.wav"
+      >
+    >
+    <ITEM
+      POSITION 4.1215909490129
+      SNAPOFFS 0
+      LENGTH 4.96380270441763
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1.1 0 0.84221175539662 1 1 0 0 1 0 0 1 0 0
+      FADEOUT 1.1 1.79898893439844 0.84221175540759 3 1 0 0.693571 0 0.67 0 1 0 0
+      FADE_NEW_PARAMETERS
+      MUTE 0 0
+      SEL 0
+      IGUID {BC378A1B-0B44-4CDB-A287-C3BE28CD42D7}
+      IID 306
+      NAME 848786__swifty433__heavybreath-03.wav
+      VOLPAN 1 0 2.153066 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {7B2304E2-289E-4A58-9A34-993BBCF00E4F}
+      <SOURCE WAVE
+        FILE "C:\Users\Howsl\OneDrive\Documents\GitHub\CART346-OSaD\C10\various_sounds\848786__swifty433__heavybreath-03.wav"
+      >
+    >
+    <ITEM
+      POSITION 8.2431818980258
+      SNAPOFFS 0
+      LENGTH 3.14061643946057
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1.1 0 0.84221175540759 1 1 0 0 1 0 0 1 0 0
+      FADEOUT 3 3.14061643946057 0 3 0 0.693571 0.693571 0 0.67 0 1 0 0
+      FADE_NEW_PARAMETERS
+      MUTE 0 0
+      SEL 0
+      IGUID {B7274FBC-2BBB-485E-9DB6-DA0394B3524C}
+      IID 306
+      NAME 848786__swifty433__heavybreath-03.wav
+      VOLPAN 1 0 2.153066 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {34405D69-F55A-4C66-B260-84698510EBEB}
+      <SOURCE WAVE
+        FILE "C:\Users\Howsl\OneDrive\Documents\GitHub\CART346-OSaD\C10\various_sounds\848786__swifty433__heavybreath-03.wav"
+      >
+    >
+  >
+  <TRACK {C89922F2-E5D0-4601-B093-EBBEC476406C}
+    NAME ""
+    PEAKCOL 16576
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    SEL 0
+    REC 0 0 1 0 0 0 0 0
+    VU 64
+    TRACKHEIGHT 0 0 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {C89922F2-E5D0-4601-B093-EBBEC476406C}
+    PERF 0
+    MIDIOUT -1 -1
+    MAINSEND 1 0
+    <ITEM
+      POSITION 0
+      SNAPOFFS 0
+      LENGTH 3.90541666666667
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0 1 0 0 1 0 0
+      FADEOUT 1.1 0 0.41259492448236 1 1 0 0 1 0 0 1 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {F2E538CB-91A8-403E-B1A6-99EBAE817EB1}
+      IID 395
+      NAME 867161__davidjohnson2019__footsteps-run.wav
+      VOLPAN 1 0 0.595662 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {CCDC556C-FBC6-448D-96ED-17DA84927DF1}
+      <SOURCE WAVE
+        FILE "C:\Users\Howsl\OneDrive\Documents\GitHub\CART346-OSaD\C10\footsteps\867161__davidjohnson2019__footsteps-run.wav"
+      >
+    >
+    <ITEM
+      POSITION 3.4928217421843
+      SNAPOFFS 0
+      LENGTH 3.90541666666667
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1.1 0 0.41259492448236 1 1 0 0 1 0 0 1 0 0
+      FADEOUT 1.1 0 0.387357773166 1 1 0 0 1 0 0 1 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {F59E7E80-A784-4CEC-BDBA-D87C0F3BD9AA}
+      IID 395
+      NAME 867161__davidjohnson2019__footsteps-run.wav
+      VOLPAN 1 0 0.595662 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {2798441F-59EF-446D-B520-3F7A44158570}
+      <SOURCE WAVE
+        FILE "C:\Users\Howsl\OneDrive\Documents\GitHub\CART346-OSaD\C10\footsteps\867161__davidjohnson2019__footsteps-run.wav"
+      >
+    >
+    <ITEM
+      POSITION 7.01088063568497
+      SNAPOFFS 0
+      LENGTH 3.97707192042377
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1.1 0 0.387357773166 1 1 0 0 1 0 0 1 0 0
+      FADEOUT 1 2.39 0 1 0 0 0 1 0 0 1 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {98ECE9E6-18CC-40D6-924D-594F76181129}
+      IID 395
+      NAME 867161__davidjohnson2019__footsteps-run.wav
+      VOLPAN 1 0 0.595662 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {B5E558B0-3955-4038-B6BD-D3DDB456275E}
+      <SOURCE WAVE
+        FILE "C:\Users\Howsl\OneDrive\Documents\GitHub\CART346-OSaD\C10\footsteps\867161__davidjohnson2019__footsteps-run.wav"
+      >
+    >
+    <ITEM
+      POSITION 74.65144679005495
+      SNAPOFFS 0
+      LENGTH 3.90541666666665
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0.31483972740303 0 1 0 0 0 1 0 0 1 0 0
+      FADEOUT 1.1 0 0.41259492448236 1 1 0 0 1 0 0 1 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {F998795B-9179-44B6-A5CA-7AB40F72C05B}
+      IID 395
+      NAME 867161__davidjohnson2019__footsteps-run.wav
+      VOLPAN 1 0 0.595662 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {4F7BF21E-17D9-4362-A4C2-6F030B0A800C}
+      <SOURCE WAVE
+        FILE "C:\Users\Howsl\OneDrive\Documents\GitHub\CART346-OSaD\C10\footsteps\867161__davidjohnson2019__footsteps-run.wav"
+      >
+    >
+    <ITEM
+      POSITION 78.14426853225338
+      SNAPOFFS 0
+      LENGTH 3.90541666666665
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1.1 0 0.41259492448236 1 1 0 0 1 0 0 1 0 0
+      FADEOUT 1.1 0 0.387357773166 1 1 0 0 1 0 0 1 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {FB425CB3-CE1B-48D4-90E8-C7F7587E2911}
+      IID 395
+      NAME 867161__davidjohnson2019__footsteps-run.wav
+      VOLPAN 1 0 0.595662 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {CFFFF67D-73C2-48D7-ABD2-39E33441867A}
+      <SOURCE WAVE
+        FILE "C:\Users\Howsl\OneDrive\Documents\GitHub\CART346-OSaD\C10\footsteps\867161__davidjohnson2019__footsteps-run.wav"
+      >
+    >
+    <ITEM
+      POSITION 81.662327425757
+      SNAPOFFS 0
+      LENGTH 3.97707192042378
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1.1 0 0.387357773166 1 1 0 0 1 0 0 1 0 0
+      FADEOUT 1 2.39 0 1 0 0 0 1 0 0 1 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {69AE753D-48BD-491B-9595-71EA5C2CC580}
+      IID 395
+      NAME 867161__davidjohnson2019__footsteps-run.wav
+      VOLPAN 1 0 0.595662 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {54FED650-3E3B-49CE-BD51-C3C223FFE6B6}
+      <SOURCE WAVE
+        FILE "C:\Users\Howsl\OneDrive\Documents\GitHub\CART346-OSaD\C10\footsteps\867161__davidjohnson2019__footsteps-run.wav"
+      >
+    >
+    <ITEM
+      POSITION 91.67177836876363
+      SNAPOFFS 0
+      LENGTH 3.90541666666665
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0.31483972740303 0 1 0 0 0 1 0 0 1 0 0
+      FADEOUT 1.1 0 0.41259492448236 1 1 0 0 1 0 0 1 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {82ECD3E0-6F3C-485C-B767-068EC0453A30}
+      IID 395
+      NAME 867161__davidjohnson2019__footsteps-run.wav
+      VOLPAN 1 0 0.595662 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {2D8C74BA-D072-42B9-8F2D-81EA3E71CCA7}
+      <SOURCE WAVE
+        FILE "C:\Users\Howsl\OneDrive\Documents\GitHub\CART346-OSaD\C10\footsteps\867161__davidjohnson2019__footsteps-run.wav"
+      >
+    >
+    <ITEM
+      POSITION 95.16460011096206
+      SNAPOFFS 0
+      LENGTH 3.90541666666665
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1.1 0 0.41259492448236 1 1 0 0 1 0 0 1 0 0
+      FADEOUT 1.1 0 0.387357773166 1 1 0 0 1 0 0 1 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {0D462593-72C7-4DE0-9DDF-F26AF5C750B9}
+      IID 395
+      NAME 867161__davidjohnson2019__footsteps-run.wav
+      VOLPAN 1 0 0.595662 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {59262888-A0FF-49B8-AC48-24AACBCC5228}
+      <SOURCE WAVE
+        FILE "C:\Users\Howsl\OneDrive\Documents\GitHub\CART346-OSaD\C10\footsteps\867161__davidjohnson2019__footsteps-run.wav"
+      >
+    >
+    <ITEM
+      POSITION 98.68265900446568
+      SNAPOFFS 0
+      LENGTH 3.97707192042377
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1.1 0 0.387357773166 1 1 0 0 1 0 0 1 0 0
+      FADEOUT 1.1 2.39 0.83973092488978 1 1 0 0 1 0 0 1 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {484D7A99-5620-41F1-A140-5A2C25C99870}
+      IID 395
+      NAME 867161__davidjohnson2019__footsteps-run.wav
+      VOLPAN 1 0 0.595662 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {60C99C53-DC73-4753-9FF5-5C86E7A532BC}
+      <SOURCE WAVE
+        FILE "C:\Users\Howsl\OneDrive\Documents\GitHub\CART346-OSaD\C10\footsteps\867161__davidjohnson2019__footsteps-run.wav"
+      >
+    >
+    <ITEM
+      POSITION 101.81999999999967
+      SNAPOFFS 0
+      LENGTH 3.90541666666667
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1.1 0.31483972740297 0.83973092488978 1 1 0 0 1 0 0 1 0 0
+      FADEOUT 1.1 0 0.41259492448236 1 1 0 0 1 0 0 1 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {3AAFC729-DC23-47E3-9AD5-401DC5C9EDBB}
+      IID 395
+      NAME 867161__davidjohnson2019__footsteps-run.wav
+      VOLPAN 1 0 0.595662 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {5158D763-8087-4345-AD28-235459B979F9}
+      <SOURCE WAVE
+        FILE "C:\Users\Howsl\OneDrive\Documents\GitHub\CART346-OSaD\C10\footsteps\867161__davidjohnson2019__footsteps-run.wav"
+      >
+    >
+    <ITEM
+      POSITION 105.3128217421981
+      SNAPOFFS 0
+      LENGTH 3.90541666666667
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1.1 0 0.41259492448236 1 1 0 0 1 0 0 1 0 0
+      FADEOUT 1.1 0 0.387357773166 1 1 0 0 1 0 0 1 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {8A86AE69-7ECA-4633-84FC-09F995474A9D}
+      IID 395
+      NAME 867161__davidjohnson2019__footsteps-run.wav
+      VOLPAN 1 0 0.595662 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {AF62DCED-913B-498A-8E8B-A1A487FDFD3C}
+      <SOURCE WAVE
+        FILE "C:\Users\Howsl\OneDrive\Documents\GitHub\CART346-OSaD\C10\footsteps\867161__davidjohnson2019__footsteps-run.wav"
+      >
+    >
+    <ITEM
+      POSITION 108.83088063570172
+      SNAPOFFS 0
+      LENGTH 3.97707192042373
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1.1 0 0.387357773166 1 1 0 0 1 0 0 1 0 0
+      FADEOUT 1 2.39 0 1 0 0 0 1 0 0 1 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {F10DB1AC-D0F3-4D1E-9AED-74D864C7A80F}
+      IID 395
+      NAME 867161__davidjohnson2019__footsteps-run.wav
+      VOLPAN 1 0 0.595662 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {1137850B-E9DF-4D73-857C-028CA92F4805}
+      <SOURCE WAVE
+        FILE "C:\Users\Howsl\OneDrive\Documents\GitHub\CART346-OSaD\C10\footsteps\867161__davidjohnson2019__footsteps-run.wav"
+      >
+    >
+  >
+  <TRACK {3032BD0A-903C-4BA2-854C-5FB23BEDD54D}
+    NAME ""
+    PEAKCOL 16576
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    SEL 0
+    REC 0 0 1 0 0 0 0 0
+    VU 64
+    TRACKHEIGHT 0 0 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {3032BD0A-903C-4BA2-854C-5FB23BEDD54D}
+    PERF 0
+    MIDIOUT -1 -1
+    MAINSEND 1 0
+    <ITEM
+      POSITION 65.275708536183
+      SNAPOFFS 0
+      LENGTH 1.75685151903171
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1.1 0.25097878847798 0.22110493643284 1 1 0 0 1 0 0 1 0 0
+      FADEOUT 1.1 0.01 0.21520643610634 1 1 0 0 1 0 0 1 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {DDC260A2-5D66-4960-8174-338E1C94E8D0}
+      IID 314
+      NAME 514585__gabitomed__footsteps_running.wav
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {7CC7C1F5-25B6-48A3-8A54-D5523B607D64}
+      <SOURCE WAVE
+        FILE "C:\Users\Howsl\OneDrive\Documents\GitHub\CART346-OSaD\C10\footsteps\514585__gabitomed__footsteps_running.wav"
+      >
+    >
+    <ITEM
+      POSITION 66.81735361910837
+      SNAPOFFS 0
+      LENGTH 1.75685151903177
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1.1 0.25097878847798 0.21520643610634 1 1 0 0 1 0 0 1 0 0
+      FADEOUT 1.1 0.01 0.22061541759729 1 1 0 0 1 0 0 1 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {BBD619B6-405D-40D9-892A-AC48BAB2914D}
+      IID 314
+      NAME 514585__gabitomed__footsteps_running.wav
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {F5F204AB-6F8F-42EE-AB23-918642AC9A56}
+      <SOURCE WAVE
+        FILE "C:\Users\Howsl\OneDrive\Documents\GitHub\CART346-OSaD\C10\footsteps\514585__gabitomed__footsteps_running.wav"
+      >
+    >
+    <ITEM
+      POSITION 68.35358972054286
+      SNAPOFFS 0
+      LENGTH 1.75685151903177
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1.1 0.25097878847801 0.22061541759729 1 1 0 0 1 0 0 1 0 0
+      FADEOUT 1.1 0.01 0.21520643610634 1 1 0 0 1 0 0 1 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {5298069B-0607-46E3-9E43-4471C36EC939}
+      IID 314
+      NAME 514585__gabitomed__footsteps_running.wav
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {D7B21D51-5607-4FAF-BD05-FDE1C5398ACC}
+      <SOURCE WAVE
+        FILE "C:\Users\Howsl\OneDrive\Documents\GitHub\CART346-OSaD\C10\footsteps\514585__gabitomed__footsteps_running.wav"
+      >
+    >
+    <ITEM
+      POSITION 69.89523480353722
+      SNAPOFFS 0
+      LENGTH 1.75685151903177
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1.1 0.25097878847801 0.21520643610634 1 1 0 0 1 0 0 1 0 0
+      FADEOUT 1.1 0.01 0.21075837621557 1 1 0 0 1 0 0 1 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {425FAAD3-7F38-47ED-83DF-7D5878C7C3F0}
+      IID 314
+      NAME 514585__gabitomed__footsteps_running.wav
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {BCF8FD33-670A-44F6-9D3E-54B2D0C1409D}
+      <SOURCE WAVE
+        FILE "C:\Users\Howsl\OneDrive\Documents\GitHub\CART346-OSaD\C10\footsteps\514585__gabitomed__footsteps_running.wav"
+      >
+    >
+    <ITEM
+      POSITION 71.44132794635343
+      SNAPOFFS 0
+      LENGTH 1.75685151903171
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1.1 0.25097878847795 0.21075837621557 1 1 0 0 1 0 0 1 0 0
+      FADEOUT 1.1 0.01 0.21520643610634 1 1 0 0 1 0 0 1 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {B42E6F72-07C0-4DA2-83A5-C6D7C97351DC}
+      IID 314
+      NAME 514585__gabitomed__footsteps_running.wav
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {F670FA77-3935-40A7-905C-E4D58C6CAB67}
+      <SOURCE WAVE
+        FILE "C:\Users\Howsl\OneDrive\Documents\GitHub\CART346-OSaD\C10\footsteps\514585__gabitomed__footsteps_running.wav"
+      >
+    >
+    <ITEM
+      POSITION 72.98297302923137
+      SNAPOFFS 0
+      LENGTH 1.75685151903178
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1.1 0.25097878847795 0.21520643610634 1 1 0 0 1 0 0 1 0 0
+      FADEOUT 1 0.44916359461254 0 1 0 0 0 1 0 0 1 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {5A19DE70-DC1C-4087-9A98-2E9D8B99C648}
+      IID 314
+      NAME 514585__gabitomed__footsteps_running.wav
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {7012DF30-9AB6-46DC-918E-3E252D13E6E7}
+      <SOURCE WAVE
+        FILE "C:\Users\Howsl\OneDrive\Documents\GitHub\CART346-OSaD\C10\footsteps\514585__gabitomed__footsteps_running.wav"
+      >
+    >
+  >
+  <TRACK {82A57E43-AB04-4DF2-966F-9F510355D303}
+    NAME ""
+    PEAKCOL 16576
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    SEL 1
+    REC 0 0 1 0 0 0 0 0
+    VU 64
+    TRACKHEIGHT 0 0 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {82A57E43-AB04-4DF2-966F-9F510355D303}
+    PERF 0
+    MIDIOUT -1 -1
+    MAINSEND 1 0
+    <ITEM
+      POSITION 10.96
+      SNAPOFFS 0
+      LENGTH 6.85497336174582
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0.46 0 1 0 0 0 1 0 0 1 0 0
+      FADEOUT 1.1 0 1.12497336174582 1 1 0 0 1 0 0 1 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {A571C006-B4A7-4DED-88CD-1C8E60FE81D5}
+      IID 283
+      NAME 412459__soonas__walk-to-dungeon.mp3
+      VOLPAN 1 0 0.223872 -1
+      SOFFS 0.36943539938517
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {B0F64F55-BFF9-4E53-BFE7-9CC8540DFC06}
+      <SOURCE MP3
+        FILE "C:\Users\Howsl\OneDrive\Documents\GitHub\CART346-OSaD\C10\footsteps\412459__soonas__walk-to-dungeon.mp3" 1
+      >
+    >
+    <ITEM
+      POSITION 16.69
+      SNAPOFFS 0
+      LENGTH 6.85497336174583
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1.1 0.46 1.12497336174582 1 1 0 0 1 0 0 1 0 0
+      FADEOUT 1.1 0 1.15080102804778 1 1 0 0 1 0 0 1 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {C2D37D5C-F11C-481C-BC90-D902BEB23AB2}
+      IID 283
+      NAME 412459__soonas__walk-to-dungeon.mp3
+      VOLPAN 1 0 0.223872 -1
+      SOFFS 0.36943539938517
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {46F473B5-E09B-4682-9F29-251B1EA1F9B3}
+      <SOURCE MP3
+        FILE "C:\Users\Howsl\OneDrive\Documents\GitHub\CART346-OSaD\C10\footsteps\412459__soonas__walk-to-dungeon.mp3" 1
+      >
+    >
+    <ITEM
+      POSITION 22.39417233369805
+      SNAPOFFS 0
+      LENGTH 6.85497336174581
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1.1 0.46 1.15080102804778 1 1 0 0 1 0 0 1 0 0
+      FADEOUT 1.1 0 1.12497336174582 1 1 0 0 1 0 0 1 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {857FD494-8218-4328-8847-94B4588EDC69}
+      IID 283
+      NAME 412459__soonas__walk-to-dungeon.mp3
+      VOLPAN 1 0 0.223872 -1
+      SOFFS 0.36943539938517
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {BA5319CD-4B61-4B43-B184-7B06998E2F26}
+      <SOURCE MP3
+        FILE "C:\Users\Howsl\OneDrive\Documents\GitHub\CART346-OSaD\C10\footsteps\412459__soonas__walk-to-dungeon.mp3" 1
+      >
+    >
+    <ITEM
+      POSITION 28.12417233367942
+      SNAPOFFS 0
+      LENGTH 6.85497336174582
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1.1 0.46 1.12497336174582 1 1 0 0 1 0 0 1 0 0
+      FADEOUT 1.1 0 1.18379197247803 1 1 0 0 1 0 0 1 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {73FC51A8-C574-494B-B5FB-35E6054412CC}
+      IID 283
+      NAME 412459__soonas__walk-to-dungeon.mp3
+      VOLPAN 1 0 0.223872 -1
+      SOFFS 0.36943539938517
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {9C48E28C-4451-4DC3-AC3C-5D2A7F54AE1E}
+      <SOURCE MP3
+        FILE "C:\Users\Howsl\OneDrive\Documents\GitHub\CART346-OSaD\C10\footsteps\412459__soonas__walk-to-dungeon.mp3" 1
+      >
+    >
+    <ITEM
+      POSITION 33.79535372294721
+      SNAPOFFS 0
+      LENGTH 6.85497336174583
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1.1 0.46 1.18379197247803 1 1 0 0 1 0 0 1 0 0
+      FADEOUT 1 0 0 1 0 0 0 1 0 0 1 0 0
+      MUTE 0 0
+      SEL 1
+      IGUID {8571708B-A076-41B4-9944-C5261DCAFD33}
+      IID 283
+      NAME 412459__soonas__walk-to-dungeon.mp3
+      VOLPAN 1 0 0.223872 -1
+      SOFFS 0.36943539938517
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {3F289A8B-E9C1-4AA0-8BA0-558058EC97CC}
+      <SOURCE MP3
+        FILE "C:\Users\Howsl\OneDrive\Documents\GitHub\CART346-OSaD\C10\footsteps\412459__soonas__walk-to-dungeon.mp3" 1
+      >
+    >
+    <ITEM
+      POSITION 43.68723006660959
+      SNAPOFFS 0
+      LENGTH 6.85497336174581
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0.46 0 1 0 0 0 1 0 0 1 0 0
+      FADEOUT 1.1 0 1.13794895992175 1 1 0 0 1 0 0 1 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {B3A90368-72AC-4239-BA75-D733D63C8966}
+      IID 283
+      NAME 412459__soonas__walk-to-dungeon.mp3
+      VOLPAN 1 0 0.281838 -1
+      SOFFS 0.36943539938517
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {6D0CD19A-B504-4526-8663-9222E2B0389A}
+      <SOURCE MP3
+        FILE "C:\Users\Howsl\OneDrive\Documents\GitHub\CART346-OSaD\C10\footsteps\412459__soonas__walk-to-dungeon.mp3" 1
+      >
+    >
+    <ITEM
+      POSITION 55.77677800957068
+      SNAPOFFS 0
+      LENGTH 3.59707570179199
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0.46 0 1 0 0 0 1 0 0 1 0 0
+      FADEOUT 1.1 0 0.41768159990936 1 1 0 0 1 0 0 1 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {F97970AC-3321-4507-89E4-9206F972744F}
+      IID 283
+      NAME 412459__soonas__walk-to-dungeon.mp3
+      VOLPAN 1 0 0.281838 -1
+      SOFFS 3.62733305933898
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {52F58A42-3984-41CB-B790-09290E8715BC}
+      <SOURCE MP3
+        FILE "C:\Users\Howsl\OneDrive\Documents\GitHub\CART346-OSaD\C10\footsteps\412459__soonas__walk-to-dungeon.mp3" 1
+      >
+    >
+    <ITEM
+      POSITION 58.95617211145332
+      SNAPOFFS 0
+      LENGTH 3.59707570179201
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1.1 0.46 0.41768159990936 1 1 0 0 1 0 0 1 0 0
+      FADEOUT 1.1 0 0.9672065064076 1 1 0 0 1 0 0 1 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {10F5479A-E29F-468D-84B5-62875B97E02C}
+      IID 283
+      NAME 412459__soonas__walk-to-dungeon.mp3
+      VOLPAN 1 0 0.281838 -1
+      SOFFS 3.62733305933898
+      PLAYRATE 1.5 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {5DB89CF9-18EB-435C-897C-68C0FC859BA3}
+      <SOURCE MP3
+        FILE "C:\Users\Howsl\OneDrive\Documents\GitHub\CART346-OSaD\C10\footsteps\412459__soonas__walk-to-dungeon.mp3" 1
+      >
+    >
+    <ITEM
+      POSITION 61.58604130683773
+      SNAPOFFS 0
+      LENGTH 3.80742256648955
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1.1 0.46 0.9672065064076 1 1 0 0 1 0 0 1 0 0
+      FADEOUT 1 0.01 0 1 0 0 0 1 0 0 1 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {CEC0DCB1-4D38-4AB8-BC40-1F61C11971CD}
+      IID 283
+      NAME 412459__soonas__walk-to-dungeon.mp3
+      VOLPAN 1 0 0.281838 -1
+      SOFFS 0.36943539938517
+      PLAYRATE 2 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {434B3830-D443-47CC-B08B-15D2DDF9712E}
+      <SOURCE MP3
+        FILE "C:\Users\Howsl\OneDrive\Documents\GitHub\CART346-OSaD\C10\footsteps\412459__soonas__walk-to-dungeon.mp3" 1
+      >
+    >
+    <ITEM
+      POSITION 117.50422498026683
+      SNAPOFFS 0
+      LENGTH 2.56627360976096
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0 1 0 0 1 0 0
+      FADEOUT 1.1 0 1.13794895992175 1 1 0 0 1 0 0 1 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {D1882BDF-FD1A-4957-B37E-6C7D6721B5CE}
+      IID 283
+      NAME 412459__soonas__walk-to-dungeon.mp3
+      VOLPAN 1 0 0.281838 -1
+      SOFFS 0.36943539938517
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {AE0043D5-6C86-46D9-983D-02946BBFF868}
+      <SOURCE MP3
+        FILE "C:\Users\Howsl\OneDrive\Documents\GitHub\CART346-OSaD\C10\footsteps\412459__soonas__walk-to-dungeon.mp3" 1
+      >
+    >
+  >
+  <TRACK {272E57C3-5D43-443B-B617-D619A12AB8F4}
+    NAME 816416__darklitstudio__dark-ambienceatmosphere-cave-dungeon-echo
+    PEAKCOL 16576
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    SEL 0
+    REC 0 0 1 0 0 0 0 0
+    VU 64
+    TRACKHEIGHT 0 0 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {272E57C3-5D43-443B-B617-D619A12AB8F4}
+    PERF 0
+    MIDIOUT -1 -1
+    MAINSEND 1 0
+    <ITEM
+      POSITION 0
+      SNAPOFFS 0
+      LENGTH 66.763
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0 1 0 0 1 0 0
+      FADEOUT 1 0 0 1 0 0 0 1 0 0 1 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {BD3DFD2E-AFDD-47A7-AECD-AFF6F4C61D07}
+      IID 641
+      NAME 816416__darklitstudio__dark-ambienceatmosphere-cave-dungeon-echo.wav
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {D027B9A1-D1B5-4DBE-A05C-F73748F65792}
+      <SOURCE WAVE
+        FILE "Media\816416__darklitstudio__dark-ambienceatmosphere-cave-dungeon-echo.wav"
+      >
+      <EXT
+        ORIGINAL_FILENAME C:\Users\Howsl\OneDrive\Documents\GitHub\CART346-OSaD\C10\ambience\816416__darklitstudio__dark-ambienceatmosphere-cave-dungeon-echo.wav
+      >
+    >
+  >
+  <TRACK {F71B6503-E9A0-4C4D-8CB0-DB5AEC13477D}
+    NAME 60598__tunehntr_2day__sfx-angelic_-choir_-ahhhh_-dm-chord-90bpm-320kb
+    PEAKCOL 16576
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    SEL 0
+    REC 0 0 1 0 0 0 0 0
+    VU 64
+    TRACKHEIGHT 0 0 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {F71B6503-E9A0-4C4D-8CB0-DB5AEC13477D}
+    PERF 0
+    MIDIOUT -1 -1
+    MAINSEND 1 0
+    <ITEM
+      POSITION 17.73491919703521
+      SNAPOFFS 0
+      LENGTH 24.0203911564626
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 2 22.5415795401569 0 2 0 0.326643 0.326643 1 0 0 1 0 0
+      FADEOUT 1 1.42356264684453 0 1 0 0 0 1 0 0 1 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {ECAD8AEB-1F2E-4C5E-BF97-E5C5D770405E}
+      IID 642
+      NAME 60598__tunehntr_2day__sfx-angelic_-choir_-ahhhh_-dm-chord-90bpm-320kb.mp3
+      VOLPAN 1 0 0.446684 -1
+      SOFFS 0
+      PLAYRATE 1.33333333333333 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {D977D3DE-FE78-4ED1-A026-2C5F9156BB9E}
+      <SOURCE MP3
+        FILE "Media\60598__tunehntr_2day__sfx-angelic_-choir_-ahhhh_-dm-chord-90bpm-320kb.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME C:\Users\Howsl\OneDrive\Documents\GitHub\CART346-OSaD\C10\various_sounds\60598__tunehntr_2day__sfx-angelic_-choir_-ahhhh_-dm-chord-90bpm-320kb.mp3
+      >
+    >
+  >
+  <TRACK {65D68CDD-49F3-46BF-A6CF-50AFD8990D29}
+    NAME soumages-a-door-got-kicked-579124
+    PEAKCOL 16576
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    SEL 0
+    REC 0 0 1 0 0 0 0 0
+    VU 64
+    TRACKHEIGHT 0 0 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {65D68CDD-49F3-46BF-A6CF-50AFD8990D29}
+    PERF 0
+    MIDIOUT -1 -1
+    MAINSEND 1 0
+    <ITEM
+      POSITION 41.21573121803198
+      SNAPOFFS 0
+      LENGTH 8.01697916666666
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0 1 0 0 1 0 0
+      FADEOUT 1 0 0 1 0 0 0 1 0 0 1 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {BB5CB464-D9E7-4A84-B1F3-269491EA0DFF}
+      IID 649
+      NAME soumages-a-door-got-kicked-579124.mp3
+      VOLPAN 1 0 0.544744 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {E0F91C81-351A-42B5-9569-62F4645C4AB6}
+      <SOURCE MP3
+        FILE "Media\soumages-a-door-got-kicked-579124.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME C:\Users\Howsl\Downloads\soumages-a-door-got-kicked-579124.mp3
+      >
+    >
+    <ITEM
+      POSITION 84.39335113655774
+      SNAPOFFS 0
+      LENGTH 8.01697916666657
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0 1 0 0 1 0 0
+      FADEOUT 1 0 0 1 0 0 0 1 0 0 1 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {12E1E577-1EFC-43A5-AFDB-C4959EAF59FB}
+      IID 649
+      NAME soumages-a-door-got-kicked-579124.mp3
+      VOLPAN 1 0 0.544744 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {860E02EA-4518-466D-9E28-BD14EFF5EF61}
+      <SOURCE MP3
+        FILE "Media\soumages-a-door-got-kicked-579124.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME C:\Users\Howsl\Downloads\soumages-a-door-got-kicked-579124.mp3
+      >
+    >
+  >
+  <TRACK {54D42256-7B84-4EDF-AD62-A2090EC24ADD}
+    NAME 825228__armandem__choir-hum-loop-for-game-loot
+    PEAKCOL 16576
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    SEL 0
+    REC 0 0 1 0 0 0 0 0
+    VU 64
+    TRACKHEIGHT 0 0 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {54D42256-7B84-4EDF-AD62-A2090EC24ADD}
+    PERF 0
+    MIDIOUT -1 -1
+    MAINSEND 1 0
+    <ITEM
+      POSITION 45.64981901838899
+      SNAPOFFS 0
+      LENGTH 6.51579531990764
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 3.57191189223852 0 1 0 0 0 1 0 0 1 0 0
+      FADEOUT 1 1.25605692913882 0 1 0 0 0 1 0 0 1 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {3EC858E9-BF95-4C3E-904C-F05106516815}
+      IID 655
+      NAME 825228__armandem__choir-hum-loop-for-game-loot.wav
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {2B4481C0-93F1-4890-9DE0-7784C17A779E}
+      <SOURCE WAVE
+        FILE "Media\825228__armandem__choir-hum-loop-for-game-loot.wav"
+      >
+      <EXT
+        ORIGINAL_FILENAME C:\Users\Howsl\OneDrive\Documents\GitHub\CART346-OSaD\C10\various_sounds\825228__armandem__choir-hum-loop-for-game-loot.wav
+      >
+    >
+  >
+  <TRACK {446893AB-5F07-4ABA-871B-D44B375205F2}
+    NAME angel-gasp
+    PEAKCOL 16576
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    SEL 0
+    REC 0 0 1 0 0 0 0 0
+    VU 64
+    TRACKHEIGHT 0 0 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {446893AB-5F07-4ABA-871B-D44B375205F2}
+    PERF 0
+    MIDIOUT -1 -1
+    MAINSEND 1 0
+    <FXCHAIN
+      WNDRECT 24 52 655 408
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+      BYPASS 0 0 0
+      <VST "VST: ReaVerbate (Cockos)" reaverbate.dll 0 "" 1920361016<56535472766238726561766572626174> ""
+        OGJ2cu9e7f4CAAAAAQAAAAAAAAACAAAAAAAAAAIAAAABAAAAAAAAAAIAAAAAAAAAKAAAAAAAAAAAABAA
+        776t3g3wrd5DAgA/AACAP99rbD8AAAAAAACAPwAAAADQd2s+eYyEPQ==
+        AAAQAAAA
+      >
+      MULTIFXLINK 0
+      FLOATPOS 0 0 0 0
+      FXID {803F8F7D-2CF8-40F9-9B2A-E272926E3371}
+      WAK 0 0
+    >
+    <ITEM
+      POSITION 55.17166536068278
+      SNAPOFFS 0
+      LENGTH 0.68541666666665
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0 1 0 0 1 0 0
+      FADEOUT 1 0 0 1 0 0 0 1 0 0 1 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {C918F2E1-BC3E-4953-BCB5-5017AF4F03C6}
+      IID 654
+      NAME angel-gasp.mp3
+      VOLPAN 1 0 0.375837 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {6EA3A982-455F-4A5C-9528-832AAF561B3E}
+      <SOURCE MP3
+        FILE "Media\angel-gasp.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME C:\Users\Howsl\OneDrive\Documents\GitHub\CART346-OSaD\C10\various_sounds\angel-gasp.mp3
+      >
+    >
+    <ITEM
+      POSITION 105.8464515825035
+      SNAPOFFS 0
+      LENGTH 0.68541666666663
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0 1 0 0 1 0 0
+      FADEOUT 1 0 0 1 0 0 0 1 0 0 1 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {B461D523-3A4D-4330-970A-201229D5A7C5}
+      IID 654
+      NAME angel-gasp.mp3
+      VOLPAN 1 0 0.375837 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {CDDB0D82-3828-4C7B-A997-659CDC9726CB}
+      <SOURCE MP3
+        FILE "Media\angel-gasp.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME C:\Users\Howsl\OneDrive\Documents\GitHub\CART346-OSaD\C10\various_sounds\angel-gasp.mp3
+      >
+    >
+    <ITEM
+      POSITION 116.0073026945974
+      SNAPOFFS 0
+      LENGTH 0.68541666666654
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0 1 0 0 1 0 0
+      FADEOUT 1 0 0 1 0 0 0 1 0 0 1 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {E3206958-E57D-4D96-8C8E-127B6544F39C}
+      IID 654
+      NAME angel-gasp.mp3
+      VOLPAN 1 0 0.375837 -1
+      SOFFS 0.00000000000012
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {C5C03C34-6DF2-49F0-A6D1-734950E6A6FB}
+      <SOURCE SECTION
+        LENGTH 0.68541666666654
+        MODE 3
+        STARTPOS 0
+        OVERLAP 0.01
+        <SOURCE MP3
+          FILE "Media\angel-gasp.mp3" 1
+        >
+      >
+      <EXT
+        ORIGINAL_FILENAME C:\Users\Howsl\OneDrive\Documents\GitHub\CART346-OSaD\C10\various_sounds\angel-gasp.mp3
+      >
+    >
+  >
+  <TRACK {ACC5D198-BB39-49E8-8420-4D430055A1D1}
+    NAME 784585__artninja__tmnt_2012_inspired_sword_draws_w_ringouts_01082025
+    PEAKCOL 16576
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    SEL 0
+    REC 0 0 1 0 0 0 0 0
+    VU 64
+    TRACKHEIGHT 0 0 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {ACC5D198-BB39-49E8-8420-4D430055A1D1}
+    PERF 0
+    MIDIOUT -1 -1
+    MAINSEND 1 0
+    <FXCHAIN
+      WNDRECT 56 84 655 408
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+      BYPASS 0 0 0
+      <VST "VST: ReaVerbate (Cockos)" reaverbate.dll 0 "" 1920361016<56535472766238726561766572626174> ""
+        OGJ2cu9e7f4CAAAAAQAAAAAAAAACAAAAAAAAAAIAAAABAAAAAAAAAAIAAAAAAAAAKAAAAAAAAAAAABAA
+        776t3g3wrd5DAgA/AACAPxufWT8AAAA/AACAPwAAAAAAAIA/AAAAAA==
+        AAAQAAAA
+      >
+      MULTIFXLINK 0
+      FLOATPOS 0 0 0 0
+      FXID {308C15B0-ED64-4706-ADDE-167BD6BB279D}
+      WAK 0 0
+    >
+    <ITEM
+      POSITION 54.75623175464541
+      SNAPOFFS 0
+      LENGTH 1.11949604426725
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0 1 0 0 1 0 0
+      FADEOUT 1 0 0 1 0 0 0 1 0 0 1 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {0375A933-D9A2-4077-80D9-A3EC4E245689}
+      IID 656
+      NAME 784585__artninja__tmnt_2012_inspired_sword_draws_w_ringouts_01082025.wav
+      VOLPAN 1 0 0.613056 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {582956E2-A9FB-4B06-84D1-BF993546DEC2}
+      <SOURCE WAVE
+        FILE "Media\784585__artninja__tmnt_2012_inspired_sword_draws_w_ringouts_01082025.wav"
+      >
+      <EXT
+        ORIGINAL_FILENAME C:\Users\Howsl\OneDrive\Documents\GitHub\CART346-OSaD\C10\various_sounds\784585__artninja__tmnt_2012_inspired_sword_draws_w_ringouts_01082025.wav
+      >
+    >
+    <ITEM
+      POSITION 105.43101797648706
+      SNAPOFFS 0
+      LENGTH 1.11949604426725
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0 1 0 0 1 0 0
+      FADEOUT 1 0 0 1 0 0 0 1 0 0 1 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {CE16A4E7-6DA0-45E1-8971-D7FF13A3881B}
+      IID 656
+      NAME 784585__artninja__tmnt_2012_inspired_sword_draws_w_ringouts_01082025.wav
+      VOLPAN 1 0 0.613056 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {B40F08CC-783E-4996-A37B-2460312C006C}
+      <SOURCE WAVE
+        FILE "Media\784585__artninja__tmnt_2012_inspired_sword_draws_w_ringouts_01082025.wav"
+      >
+      <EXT
+        ORIGINAL_FILENAME C:\Users\Howsl\OneDrive\Documents\GitHub\CART346-OSaD\C10\various_sounds\784585__artninja__tmnt_2012_inspired_sword_draws_w_ringouts_01082025.wav
+      >
+    >
+    <ITEM
+      POSITION 115.59186908858095
+      SNAPOFFS 0
+      LENGTH 1.11949604426721
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0 1 0 0 1 0 0
+      FADEOUT 1 0 0 1 0 0 0 1 0 0 1 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {4A1280C9-D9C0-4459-871E-1345A3D3CA62}
+      IID 656
+      NAME 784585__artninja__tmnt_2012_inspired_sword_draws_w_ringouts_01082025.wav
+      VOLPAN 1 0 0.613056 -1
+      SOFFS 32.0324994205854
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {296B3FED-D387-4819-9F1B-A894BE11E151}
+      <SOURCE SECTION
+        LENGTH 1.11949604426721
+        MODE 3
+        STARTPOS 0
+        OVERLAP 0.01
+        <SOURCE WAVE
+          FILE "Media\784585__artninja__tmnt_2012_inspired_sword_draws_w_ringouts_01082025.wav"
+        >
+      >
+      <EXT
+        ORIGINAL_FILENAME C:\Users\Howsl\OneDrive\Documents\GitHub\CART346-OSaD\C10\various_sounds\784585__artninja__tmnt_2012_inspired_sword_draws_w_ringouts_01082025.wav
+      >
+    >
+  >
+  <TRACK {46BDEED5-7340-4DB1-ABF7-66103B3BF18C}
+    NAME freesound_community-arm-grab-32330
+    PEAKCOL 16576
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    SEL 0
+    REC 0 0 1 0 0 0 0 0
+    VU 64
+    TRACKHEIGHT 0 0 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {46BDEED5-7340-4DB1-ABF7-66103B3BF18C}
+    PERF 0
+    MIDIOUT -1 -1
+    MAINSEND 1 0
+    <ITEM
+      POSITION 52.24411789636776
+      SNAPOFFS 0
+      LENGTH 2.33982434862551
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0 1 0 0 1 0 0
+      FADEOUT 1 0 0 1 0 0 0 1 0 0 1 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {FCA30CFF-2B58-4E19-8205-521145B2B89F}
+      IID 657
+      NAME freesound_community-arm-grab-32330.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {707D0776-AA96-47C1-86AA-F70B6C018AFE}
+      <SOURCE MP3
+        FILE "Media\freesound_community-arm-grab-32330.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME C:\Users\Howsl\Downloads\freesound_community-arm-grab-32330.mp3
+      >
+    >
+  >
+  <TRACK {69E6D0B6-1352-4AD2-866E-CE946EEB88E0}
+    NAME freesound_community-curtain-open-and-closing-38334
+    PEAKCOL 16576
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    SEL 0
+    REC 0 0 1 0 0 0 0 0
+    VU 64
+    TRACKHEIGHT 0 0 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {69E6D0B6-1352-4AD2-866E-CE946EEB88E0}
+    PERF 0
+    MIDIOUT -1 -1
+    MAINSEND 1 0
+    <FXCHAIN
+      WNDRECT 88 116 655 408
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+      BYPASS 0 0 0
+      <VST "VST: ReaVerbate (Cockos)" reaverbate.dll 0 "" 1920361016<56535472766238726561766572626174> ""
+        OGJ2cu9e7f4CAAAAAQAAAAAAAAACAAAAAAAAAAIAAAABAAAAAAAAAAIAAAAAAAAAKAAAAAAAAAAAABAA
+        776t3g3wrd5DAgA/AACAP4/gKj8AAAA/AACAPwAAAAAAAIA/AAAAAA==
+        AAAQAAAA
+      >
+      MULTIFXLINK 0
+      FLOATPOS 0 0 0 0
+      FXID {9B64D247-D2FC-4F1D-9375-D939533A0AC0}
+      WAK 0 0
+    >
+    <ITEM
+      POSITION 53.81418905779128
+      SNAPOFFS 0
+      LENGTH 1.45231582431676
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0 1 0 0 1 0 0
+      FADEOUT 1 0.74578380167618 0 1 0 0 0 1 0 0 1 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {4BE04C23-B0FD-415D-9C34-15EE1A1C163A}
+      IID 658
+      NAME freesound_community-curtain-open-and-closing-38334.mp3
+      VOLPAN 1 0 1.323618 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {FCD872B5-018A-4242-AB99-06A9804835F6}
+      <SOURCE MP3
+        FILE "Media\freesound_community-curtain-open-and-closing-38334.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME C:\Users\Howsl\Downloads\freesound_community-curtain-open-and-closing-38334.mp3
+      >
+    >
+    <ITEM
+      POSITION 104.31050505662311
+      SNAPOFFS 0
+      LENGTH 1.45231582431676
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0 1 0 0 1 0 0
+      FADEOUT 1 0.74578380167617 0 1 0 0 0 1 0 0 1 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {293B3386-4513-44F5-A2D1-A6834A918CB2}
+      IID 658
+      NAME freesound_community-curtain-open-and-closing-38334.mp3
+      VOLPAN 1 0 1.323618 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {677F66DE-0733-451E-9707-A5F62EC6C15C}
+      <SOURCE MP3
+        FILE "Media\freesound_community-curtain-open-and-closing-38334.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME C:\Users\Howsl\Downloads\freesound_community-curtain-open-and-closing-38334.mp3
+      >
+    >
+    <ITEM
+      POSITION 116.02667350798029
+      SNAPOFFS 0
+      LENGTH 1.45231582431673
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0.59413574024072 0 1 0 0 0 1 0 0 1 0 0
+      FADEOUT 1 0 0 1 0 0 0 1 0 0 1 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {30FEFC27-6592-4A9C-8572-B38CB331BF7D}
+      IID 658
+      NAME freesound_community-curtain-open-and-closing-38334.mp3
+      VOLPAN 1 0 1.323618 -1
+      SOFFS 9.7576425090166
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {812EF81E-490A-4C37-A6CE-108F97EBF078}
+      <SOURCE SECTION
+        LENGTH 1.45231582431673
+        MODE 3
+        STARTPOS 0
+        OVERLAP 0.01
+        <SOURCE MP3
+          FILE "Media\freesound_community-curtain-open-and-closing-38334.mp3" 1
+        >
+      >
+      <EXT
+        ORIGINAL_FILENAME C:\Users\Howsl\Downloads\freesound_community-curtain-open-and-closing-38334.mp3
+      >
+    >
+  >
+  <TRACK {2BF2AE84-3D10-429C-A3BF-89A518B5A80E}
+    NAME 166187__drminky__creepy-dungeon-ambience
+    PEAKCOL 16576
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    SEL 0
+    REC 0 0 1 0 0 0 0 0
+    VU 64
+    TRACKHEIGHT 0 0 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {2BF2AE84-3D10-429C-A3BF-89A518B5A80E}
+    PERF 0
+    MIDIOUT -1 -1
+    MAINSEND 1 0
+    <ITEM
+      POSITION 66.57101724435742
+      SNAPOFFS 0
+      LENGTH 53.5772472126329
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0 1 0 0 1 0 0
+      FADEOUT 1 3.88829334812274 0 1 0 0 0 1 0 0 1 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {0E53CA8E-1DCE-4C74-8E24-D7D8E66D4C57}
+      IID 665
+      NAME 166187__drminky__creepy-dungeon-ambience.wav
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {0FEFC1EF-9C94-4230-BA22-358E765AD214}
+      <SOURCE WAVE
+        FILE "Media\166187__drminky__creepy-dungeon-ambience.wav"
+      >
+      <EXT
+        ORIGINAL_FILENAME C:\Users\Howsl\OneDrive\Documents\GitHub\CART346-OSaD\C10\ambience\166187__drminky__creepy-dungeon-ambience.wav
+      >
+    >
+  >
+  <TRACK {1533F5D8-C20E-43DB-B001-AF3B57330737}
+    NAME ""
+    PEAKCOL 16576
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    SEL 0
+    REC 0 0 1 0 0 0 0 0
+    VU 64
+    TRACKHEIGHT 0 0 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {1533F5D8-C20E-43DB-B001-AF3B57330737}
+    PERF 0
+    MIDIOUT -1 -1
+    MAINSEND 1 0
+    <ITEM
+      POSITION 75.95661636271062
+      SNAPOFFS 0
+      LENGTH 8.33412698412695
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0 1 0 0 1 0 0
+      FADEOUT 1 8.33412698412695 0 1 0 0 0 1 0 0 1 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {C69437A5-4651-4F24-83CD-8399D0922436}
+      IID 305
+      NAME 753178__vilkas_sound__monster-stomp-footsteps-sequence.mp3
+      VOLPAN 1 0 0.281838 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {3B179C8A-7C5A-4AD7-9F63-7C85FE2B1510}
+      <SOURCE MP3
+        FILE "C:\Users\Howsl\OneDrive\Documents\GitHub\CART346-OSaD\C10\footsteps\753178__vilkas_sound__monster-stomp-footsteps-sequence.mp3" 1
+      >
+    >
+  >
+  <TRACK {3918EE56-0F05-4E52-A8B6-C90FCF4D5EC0}
+    NAME 492254__soundflakes__tyrael-sword-slice-flesh-02
+    PEAKCOL 16576
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    SEL 0
+    REC 0 0 1 0 0 0 0 0
+    VU 64
+    TRACKHEIGHT 0 0 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {3918EE56-0F05-4E52-A8B6-C90FCF4D5EC0}
+    PERF 0
+    MIDIOUT -1 -1
+    MAINSEND 1 0
+    <ITEM
+      POSITION 112.83827296248637
+      SNAPOFFS 0
+      LENGTH 1.59687074829932
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0 1 0 0 1 0 0
+      FADEOUT 1 0 0 1 0 0 0 1 0 0 1 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {DA856AAA-64F8-486B-8BF1-547E1C977930}
+      IID 703
+      NAME 492254__soundflakes__tyrael-sword-slice-flesh-02.wav
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {32CE8D61-BD23-488B-B694-6D81541D2D12}
+      <SOURCE WAVE
+        FILE "Media\492254__soundflakes__tyrael-sword-slice-flesh-02.wav"
+      >
+      <EXT
+        ORIGINAL_FILENAME C:\Users\Howsl\OneDrive\Documents\GitHub\CART346-OSaD\C10\various_sounds\492254__soundflakes__tyrael-sword-slice-flesh-02.wav
+      >
+    >
+  >
+  <TRACK {F26C43FD-E07E-4A7C-8ECC-212C24FAF6D2}
+    NAME universfield-heavy-body-fall-352446
+    PEAKCOL 16576
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    SEL 0
+    REC 0 0 1 0 0 0 0 0
+    VU 64
+    TRACKHEIGHT 0 0 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {F26C43FD-E07E-4A7C-8ECC-212C24FAF6D2}
+    PERF 0
+    MIDIOUT -1 -1
+    MAINSEND 1 0
+    <FXCHAIN
+      WNDRECT 24 52 655 408
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+      BYPASS 0 0 0
+      <VST "VST: ReaVerbate (Cockos)" reaverbate.dll 0 "" 1920361016<56535472766238726561766572626174> ""
+        OGJ2cu9e7f4CAAAAAQAAAAAAAAACAAAAAAAAAAIAAAABAAAAAAAAAAIAAAAAAAAAKAAAAAAAAAAAABAA
+        776t3g3wrd5DAgA/AACAP0PmTj9jDoI+AACAPwAAAAAAAIA/AAAAAA==
+        AAAQAAAA
+      >
+      MULTIFXLINK 0
+      FLOATPOS 0 0 0 0
+      FXID {37FF4341-5D32-47BF-ABF8-8B7715595DE2}
+      WAK 0 0
+    >
+    <ITEM
+      POSITION 114.25486884569672
+      SNAPOFFS 0
+      LENGTH 2.37697916666667
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0 1 0 0 1 0 0
+      FADEOUT 1 0 0 1 0 0 0 1 0 0 1 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {28E52065-2E88-4934-AF51-C33A3DA4C257}
+      IID 710
+      NAME universfield-heavy-body-fall-352446.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {65416CE5-C095-493D-B93E-3F0F291BDE69}
+      <SOURCE MP3
+        FILE "Media\universfield-heavy-body-fall-352446.mp3" 1
+      >
+      <EXT
+        ORIGINAL_FILENAME C:\Users\Howsl\Downloads\universfield-heavy-body-fall-352446.mp3
+      >
+    >
+  >
+>
