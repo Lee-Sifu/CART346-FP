@@ -1,13 +1,13 @@
 {
   "title": "Title of the piece",
   "group": "Group name",
-  "theme": "Theme of the piece",
+  "theme": "A game that doesn't exist",
   "members": [
     "Jason Lee",
     "Jordan Lobasso",
     "Haolei Ma"
   ],
-  "credit": "All sounds recorded by the group.",
+  "credit": "All sounds were recorded, synthesized, used free creative commons sounds and edited by the group.",
   "groups": 3,
   "sounds": {
     "drone": "audio/drone.mp3",
