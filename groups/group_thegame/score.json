@@ -21,18 +21,18 @@
     "Bgm-phase3.wav": "audio/Background/Bgm-phase3.wav",
     "Bgm-phase4.wav": "audio/Background/Bgm-phase4.wav",
     "Bgm-phase5.wav": "audio/Background/Bgm-phase5.wav",
-    "cave-monster.mp3": "audio/ambience/cave-monster.mp3",
-    "cave-wind.mp3": "audio/ambience/cave-wind.mp3",
+    "cave-monster.mp3": "audio/ambience/cave-monster.wav",
+    "cave-wind.mp3": "audio/ambience/cave-wind.wav",
     "creepy-dungeon-ambience.wav": "audio/ambience/creepy-dungeon-ambience.wav",
     "dark-ambienceatmosphere-cave-dungeon-echo.wav": "audio/ambience/dark-ambienceatmosphere-cave-dungeon-echo.wav",
     "dark_soundscape_loop.wav": "audio/ambience/dark_soundscape_loop.wav",
     "deep-depths-echoes-cry-wailing.wav": "audio/ambience/deep-depths-echoes-cry-wailing.wav",
-    "dripping-water-in-cave.mp3": "audio/ambience/dripping-water-in-cave.mp3",
+    "dripping-water-in-cave.wav": "audio/ambience/dripping-water-in-cave.wav",
     "dungeon_loop.wav": "audio/ambience/dungeon_loop.wav",
     "echo-dungeon.ogg": "audio/ambience/echo-dungeon.ogg",
     "horror-wind.mp3": "audio/ambience/horror-wind.mp3",
-    "nightingale-duet.mp3": "audio/ambience/nightingale-duet.mp3",
-    "riviere-river.ogg": "audio/ambience/riviere-river.ogg",
+    "nightingale-duet.mp3": "audio/ambience/nightingale-duet.wav",
+    "riviere-river.ogg": "audio/ambience/riviere-river.wav",
     "banging_to_wall.wav": "audio/door/banging_to_wall.wav",
     "castle-door-opening-and-closing.wav": "audio/door/castle-door-opening-and-closing.wav",
     "close-wooden-door-quiet.mp3": "audio/door/close-wooden-door-quiet.mp3",
@@ -131,15 +131,34 @@
       "level": 0.7
     },
     {
-      "at": "2:00",
+      "at": "1:30",
+      "groups": "C",
+      "play": "dripping-water-in-a-cave.wav",
       "ratio": 1.0,
       "glide": 30
     },
     {
-      "at": "2:40",
-      "stop": "all",
-      "fade": 20
-    }
+      "at": "2:00",
+      "groups": "D",
+      "play": "cave-wind.wav",
+      "ratio": 1.01,
+      "fade": 2,
+      "glide": 30
+    },
+    {
+      "at": "2:10",
+      "groups": "D",
+      "play": "riviere-river.wav",
+      "ratio": 1.05,
+      "fade": 2
+    },
+    {
+      "at": "2:20",
+      "groups": "D",
+      "play": "creepy-dungeon-ambience.wav",
+      "ratio": 2.01,
+      "fade": 2
+    } 
   ],
   "end": "3:00"
 }
