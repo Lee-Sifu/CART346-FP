@@ -1,6 +1,6 @@
 {
-  "title": "Title of the piece",
-  "group": "Group name",
+  "title": "Final Project: The Game That Doesn't Exist",
+  "group": "group_thegame",
   "theme": "A game that doesn't exist",
   "members": [
     "Jason Lee",
@@ -22,17 +22,18 @@
     "Bgm-phase4.wav": "audio/Background/Bgm-phase4.wav",
     "Bgm-phase5.wav": "audio/Background/Bgm-phase5.wav",
     "cave-monster.mp3": "audio/ambience/cave-monster.wav",
-    "cave-wind.mp3": "audio/ambience/cave-wind.wav",
+    "cave-wind.wav": "audio/ambience/cave-wind.wav",
     "creepy-dungeon-ambience.wav": "audio/ambience/creepy-dungeon-ambience.wav",
     "dark-ambienceatmosphere-cave-dungeon-echo.wav": "audio/ambience/dark-ambienceatmosphere-cave-dungeon-echo.wav",
     "dark_soundscape_loop.wav": "audio/ambience/dark_soundscape_loop.wav",
     "deep-depths-echoes-cry-wailing.wav": "audio/ambience/deep-depths-echoes-cry-wailing.wav",
+    "dripping-water-in-a-cave.wav": "audio/ambience/drippiing-water-in-a-cave.wav",
     "dripping-water-in-cave.wav": "audio/ambience/dripping-water-in-cave.wav",
     "dungeon_loop.wav": "audio/ambience/dungeon_loop.wav",
     "echo-dungeon.ogg": "audio/ambience/echo-dungeon.ogg",
     "horror-wind.mp3": "audio/ambience/horror-wind.mp3",
     "nightingale-duet.mp3": "audio/ambience/nightingale-duet.wav",
-    "riviere-river.ogg": "audio/ambience/riviere-river.wav",
+    "riviere-river.wav": "audio/ambience/riviere-river.wav",
     "banging_to_wall.wav": "audio/door/banging_to_wall.wav",
     "castle-door-opening-and-closing.wav": "audio/door/castle-door-opening-and-closing.wav",
     "close-wooden-door-quiet.mp3": "audio/door/close-wooden-door-quiet.mp3",
@@ -108,6 +109,7 @@
     "sword-stab-body-hit.wav": "audio/various_sounds/sword-stab-body-hit.wav",
     "sword_draws.wav": "audio/various_sounds/sword_draws.wav",
     "wake-up-scared.mp3": "audio/various_sounds/wake-up-scared.mp3"
+  
   },
   "events": [
     {
