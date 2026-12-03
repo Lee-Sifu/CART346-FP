@@ -43,6 +43,30 @@
       "example": false
     },
     {
+      "path": "beautifulfailure",
+      "title": "Fractured Time",
+      "group": "Beautiful Failure",
+      "theme": "Finding beauty in chaos, imperfection, and failure",
+      "members": [
+        "Aran Scherzer",
+        "Xueyi Xia",
+        "Ashany Sithat"
+      ],
+      "example": false
+    },
+    {
+      "path": "foreign-device",
+      "title": "Coffee Machine Life",
+      "group": "Foreign Device",
+      "theme": "A device that doesn't exist",
+      "members": [
+        "Mark",
+        "Ima",
+        "Namiko"
+      ],
+      "example": false
+    },
+    {
       "path": "group_thegame",
       "title": "Final Project: The Game That Doesn't Exist",
       "group": "group_thegame",
@@ -55,6 +79,17 @@
       "example": false
     },
     {
+      "path": "Jan_Jana",
+      "title": "Machine of the City || DEMO",
+      "group": "Jan & Jana",
+      "theme": "Machine of the City",
+      "members": [
+        "Jan Kruplewicz",
+        "Jana Ammar"
+      ],
+      "example": false
+    },
+    {
       "path": "La-Bestia",
       "title": "La Bestia Desatada",
       "group": "La Bestia Group",
@@ -63,6 +98,18 @@
         "Alex Chardon",
         "Jake Hayduk",
         "Kai Maquivar"
+      ],
+      "example": false
+    },
+    {
+      "path": "non-existent-speech",
+      "title": "BeyondWords",
+      "group": "Swagulicious",
+      "theme": "A language no one speaks",
+      "members": [
+        "Simon Medalssy",
+        "Ash Oest O'Leary",
+        "Sama Hojabri"
       ],
       "example": false
     }
