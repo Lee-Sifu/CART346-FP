@@ -11,15 +11,15 @@
   "groups": 4,
   "sounds": {
     "C11WokeupFlamephase1.wav": "audio/C11WokeupFlamephase1.wav",
-    "BGM-phase1.wav": "audio/bgm-phase1.wav",
-    "BGM-phase2.wav": "audio/bgm-phase2.wav",
-    "BGM-phase3.wav": "audio/bgm-phase3.wav",
-    "BGM-phase4.wav": "audio/bgm-phase4.wav",
-    "BGM-phase5.wav": "audio/bgm-phase5.wav",
+    "bgm-phase1.wav": "audio/bgm-phase1.wav",
+    "bgm-phase2.wav": "audio/bgm-phase2.wav",
+    "bgm-phase3.wav": "audio/bgm-phase3.wav",
+    "bgm-phase4.wav": "audio/bgm-phase4.wav",
+    "bgm-phase5.wav": "audio/bgm-phase5.wav",
     "cave-monster.wav": "audio/cave-monster.wav",
-    "cave-wind.wav": "audio/Cave-Wind.wav",
+    "Cave-Wind.wav": "audio/Cave-Wind.wav",
     "creepy-dungeon-ambience.wav": "audio/creepy-dungeon-ambience.wav",
-    "riviere-river.wav": "audio/Riviere-River.wav",
+    "riviere-river.wav": "audio/riviere-river.wav",
     "dripping-water-in-a-cave.wav": "audio/dripping-water-in-a-cave.wav",
     "scary-ambience.wav": "audio/scary-ambience.wav"
 
