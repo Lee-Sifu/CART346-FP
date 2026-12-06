@@ -18,6 +18,12 @@ A short paragraph for the audience: what the piece is about and what to listen f
 | `848786__swifty433__heavybreath-03` | |https://freesound.org/people/swifty433/sounds/848786/
 | `219590__qubodup__inhale-exhale` | |https://freesound.org/people/qubodup/sounds/219590/
 | `638897__laurenponder__monster-growls-and-grunt` | |https://freesound.org/people/LaurenPonder/sounds/638897/|
+| `24511__glaneur-de-sons__riviere-river` | |https://freesound.org/people/Glaneur%20de%20sons/sounds/24511/
+| `485802__grez1__scream14:` | |https://freesound.org/people/Grez1/sounds/485802/|
+| `176395__fawkes027__dark_soundscape_138bpm_loop` | |https://freesound.org/people/fawkes027/sounds/176395/
+| `solarmusic-dripping-water-in-cave-114694` | |https://pixabay.com/sound-effects/nature-dripping-water-in-cave-114694/
+| `freesound_community-cave-monster-43826` | |https://pixabay.com/sound-effects/horror-cave-monster-43826/
+| `lordsonny-monster-footstep-162883` | |https://pixabay.com/sound-effects/film-special-effects-monster-footstep-162883/|
 | `audio/rain.mp3` | | |
  
 
