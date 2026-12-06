@@ -11,24 +11,24 @@
   "groups": 4,
   "sounds": {
     "C11WokeupFlamephase1.wav": "audio/C11WokeupFlamephase1.wav",
-    "BGM-phase1.wav": "audio/BGM-phase1.wav",
-    "BGM-phase2.wav": "audio/BGM-phase2.wav",
-    "BGM-phase3.wav": "audio/BGM-phase3.wav",
-    "BGM-phase4.wav": "audio/BGM-phase4.wav",
-    "BGM-phase5.wav": "audio/BGM-phase5.wav",
+    "BGM-phase1.wav": "audio/bgm-phase1.wav",
+    "BGM-phase2.wav": "audio/bgm-phase2.wav",
+    "BGM-phase3.wav": "audio/bgm-phase3.wav",
+    "BGM-phase4.wav": "audio/bgm-phase4.wav",
+    "BGM-phase5.wav": "audio/bgm-phase5.wav",
     "cave-monster.wav": "audio/cave-monster.wav",
     "cave-wind.wav": "audio/Cave-Wind.wav",
-    "creepy-dungeon-ambience.wav": "audio/Creepy-Dungeon-Ambience.wav",
+    "creepy-dungeon-ambience.wav": "audio/creepy-dungeon-ambience.wav",
     "riviere-river.wav": "audio/Riviere-River.wav",
-    "dripping-water-in-a-cave.wav": "audio/Dripping-Water-in-a-Cave.wav",
-    "scary-ambience.wav": "audio/Scary-Ambience.wav"
+    "dripping-water-in-a-cave.wav": "audio/dripping-water-in-a-cave.wav",
+    "scary-ambience.wav": "audio/scary-ambience.wav"
 
   },
   "events": [
     {
       "at": "0:00",
       "groups": "AB",
-      "play": "BGM-phase1.wav",
+      "play": "bgm-phase1.wav",
       "ratio": 2.002,
       "fade": 10
     },
