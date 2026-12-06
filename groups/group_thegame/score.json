@@ -17,11 +17,11 @@
     "BGM-phase4.wav": "audio/BGM-phase4.wav",
     "BGM-phase5.wav": "audio/BGM-phase5.wav",
     "cave-monster.wav": "audio/cave-monster.wav",
-    "cave-wind.wav": "audio/cave-wind.wav",
-    "creepy-dungeon-ambience.wav": "audio/creepy-dungeon-ambience.wav",
-    "riviere-river.wav": "audio/riviere-river.wav",
-    "dripping-water-in-a-cave.wav": "audio/dripping-water-in-a-cave.wav",
-    "scary-ambience.wav": "audio/scary-ambience.wav"
+    "cave-wind.wav": "audio/Cave-Wind.wav",
+    "creepy-dungeon-ambience.wav": "audio/Creepy-Dungeon-Ambience.wav",
+    "riviere-river.wav": "audio/Riviere-River.wav",
+    "dripping-water-in-a-cave.wav": "audio/Dripping-Water-in-a-Cave.wav",
+    "scary-ambience.wav": "audio/Scary-Ambience.wav"
 
   },
   "events": [
@@ -55,7 +55,7 @@
     {
       "at": "2:00",
       "groups": "D",
-      "play": "cave-wind.wav",
+      "play": "Cave-Wind.wav",
       "ratio": 1.01,
       "fade": 2,
       "glide": 30
