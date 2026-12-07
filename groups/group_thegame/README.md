@@ -1,13 +1,12 @@
 # Title of the piece
 
-**Group:** Group name
-**Theme:** Theme of the piece
-**Members:** First Last, First Last, First Last
+**Group:** group_thegame
+**Theme:** A game that doesn't exist
+**Members:** Jason Lee, Haolei Ma, Jordan Lobasso
 
 ## Program note
 
-A short paragraph for the audience: what the piece is about and what to listen for.
-
+This ensemble is base on the theme, "A game that doesn't exist", we wanted to create a piece that gives listeners a sense of what's going on. In short your a player that's tryingh to find you way out in a dungeon. We utilized all three different sound types, field recording, synthesize and free sound.
 ## Sounds
 
 | File | Description | Source / credit |
