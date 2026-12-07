@@ -12,9 +12,9 @@
   "sounds": {
     "C11WokeupFlamephase1.wav": "audio/C11WokeupFlamephase1.wav",
     "bgm-phase1.wav": "audio/bgm-phase1.wav",
-    "bgm-phase2.mp3": "audio/bgm-phase2.mp3",
-    "bgm-phase3.mp3": "audio/bgm-phase3.mp3",
-    "bgm-phase4.mp3": "audio/bgm-phase4.mp3",
+    "bgm-phase2.wav": "audio/bgm-phase2.wav",
+    "bgm-phase3.wav": "audio/bgm-phase3.wav",
+    "bgm-phase4.wav": "audio/bgm-phase4.wav",
     "bgm-phase5.wav": "audio/bgm-phase5.wav",
     "cave-monster.wav": "audio/cave-monster.wav",
     "Cave-Wind.wav": "audio/Cave-Wind.wav",
@@ -104,7 +104,7 @@
     {
       "at": "3:30",
       "groups": "D",
-      "play": "bgm-phase2.mp3",
+      "play": "bgm-phase2.wav",
       "ratio": 1.01,
       "fade": 2
     },
@@ -188,7 +188,7 @@
     {
       "at": "8:00",
       "groups": "D",
-      "play": "bgm-phase5.mp3",
+      "play": "bgm-phase5.wav",
       "ratio": 1.01,
       "fade": 2
     },
