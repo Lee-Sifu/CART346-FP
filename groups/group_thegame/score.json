@@ -483,6 +483,18 @@
       "loop": false,
       "ratio": 1.01,
       "fade": 2.5
+    },
+    {
+      "at": "9:45",
+      "groups": "A",
+      "stop": true,
+      "fade": 15
+    },
+    {
+      "at": "9:45",
+      "groups": "CD",
+      "stop": true,
+      "fade": 15
     }
   ],
   "end": "10:00"
