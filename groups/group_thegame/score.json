@@ -38,7 +38,6 @@
       "play": "bgm-phase1.wav",
       "loop": true,
       "ratio": 1,
-      "spread": 1,
       "level": 0.32,
       "fade": 10
     },
@@ -79,7 +78,6 @@
       "play": "bgm-phase2.wav",
       "loop": true,
       "ratio": 1,
-      "spread": 1,
       "level": 0.38,
       "fade": 10
     },
@@ -196,7 +194,6 @@
       "play": "bgm-phase3.wav",
       "loop": true,
       "ratio": 1,
-      "spread": 1,
       "level": 0.5,
       "fade": 10
     },
@@ -312,7 +309,6 @@
       "play": "bgm-phase4.wav",
       "loop": true,
       "ratio": 1,
-      "spread": 1,
       "level": 0.62,
       "fade": 10
     },
@@ -434,7 +430,6 @@
       "play": "bgm-phase5.wav",
       "loop": true,
       "ratio": 1,
-      "spread": 1,
       "level": 0.48,
       "fade": 10
     },
