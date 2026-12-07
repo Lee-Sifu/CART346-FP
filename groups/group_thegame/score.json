@@ -34,6 +34,10 @@
   "events": [
     {
       "at": "0:00",
+      "spread": 1
+    },
+    {
+      "at": "0:00",
       "groups": "A",
       "play": "bgm-phase1.wav",
       "loop": true,
@@ -44,6 +48,7 @@
     {
       "at": "0:30",
       "groups": "A",
+      "sound": "bgm-phase1.wav",
       "level": 0.4,
       "fade": 30
     },
@@ -69,7 +74,7 @@
     {
       "at": "1:50",
       "groups": "A",
-      "stop": true,
+      "stop": "bgm-phase1.wav",
       "fade": 10
     },
     {
@@ -85,16 +90,18 @@
       "at": "2:00",
       "groups": "D",
       "play": "Cave-Wind.wav",
+      "loop": true,
       "ratio": 1.01,
       "fade": 2,
-      "level": 0.4,
-      "glide": 30
+      "level": 0.4
     },
     {
       "at": "2:10",
       "groups": "D",
       "play": "riviere-river.wav",
+      "loop": true,
       "ratio": 1.05,
+      "level": 0.3,
       "fade": 2
     },
     {
@@ -112,7 +119,6 @@
       "play": "inhale-exhale.wav",
       "loop": false,
       "ratio": 1.005,
-      "spread": 1,
       "level": 0.35,
       "fade": 1
     },
@@ -128,6 +134,7 @@
     {
       "at": "2:50",
       "groups": "B",
+      "sound": "bgm-phase2.wav",
       "ratio": 1.006,
       "glide": 30,
       "level": 0.48,
@@ -148,7 +155,6 @@
       "play": "monster-footsteps.wav",
       "loop": true,
       "ratio": 1.01,
-      "spread": 1,
       "level": 0.42,
       "fade": 2
     },
@@ -158,7 +164,6 @@
       "play": "heavybreath.wav",
       "loop": false,
       "ratio": 1,
-      "spread": 1,
       "level": 0.4,
       "fade": 1
     },
@@ -168,7 +173,6 @@
       "play": "monster-growl.wav",
       "loop": false,
       "ratio": 1.01,
-      "spread": 1,
       "level": 0.55,
       "fade": 1
     },
@@ -178,14 +182,31 @@
       "play": "scream.wav",
       "loop": false,
       "ratio": 1,
-      "spread": 1,
       "level": 0.55,
       "fade": 0.1
     },
     {
       "at": "3:50",
+      "groups": "C",
+      "stop": "dripping-water-in-a-cave.wav",
+      "fade": 10
+    },
+    {
+      "at": "3:50",
+      "groups": "D",
+      "stop": "Cave-Wind.wav",
+      "fade": 10
+    },
+    {
+      "at": "3:50",
+      "groups": "D",
+      "stop": "riviere-river.wav",
+      "fade": 10
+    },
+    {
+      "at": "3:50",
       "groups": "B",
-      "stop": true,
+      "stop": "bgm-phase2.wav",
       "fade": 10
     },
     {
@@ -203,7 +224,6 @@
       "play": "footsteps-run.wav",
       "loop": true,
       "ratio": 1.003,
-      "spread": 1,
       "level": 0.45,
       "fade": 0.5
     },
@@ -213,11 +233,18 @@
       "play": "heavybreath.wav",
       "loop": false,
       "ratio": 1.01,
+      "level": 0.45,
       "fade": 2
+    },
+    {
+      "at": "4:10",
+      "spread": 1.006,
+      "glide": 20
     },
     {
       "at": "4:20",
       "groups": "A",
+      "sound": "bgm-phase3.wav",
       "level": 0.58,
       "fade": 25
     },
@@ -227,6 +254,7 @@
       "play": "monster-growl.wav",
       "loop": false,
       "ratio": 1.01,
+      "level": 0.55,
       "fade": 2
     },
     {
@@ -235,7 +263,6 @@
       "play": "cave-monster.wav",
       "loop": false,
       "ratio": 1.02,
-      "spread": 1,
       "level": 0.65,
       "fade": 0.2
     },
@@ -245,15 +272,24 @@
       "play": "scary-ambience.mp3",
       "loop": false,
       "ratio": 1.01,
+      "level": 0.45,
       "fade": 2
     },
     {
       "at": "5:00",
-      "groups": "CD",
+      "groups": "C",
+      "sound": "footsteps-run.wav",
+      "ratio": 1.006,
+      "glide": 5,
+      "level": 0.42,
+      "fade": 1
+    },
+    {
+      "at": "5:00",
+      "groups": "D",
       "play": "footsteps-run.wav",
       "loop": true,
       "ratio": 1.003,
-      "spread": 1.006,
       "level": 0.42,
       "fade": 1
     },
@@ -263,12 +299,13 @@
       "play": "scream.wav",
       "loop": false,
       "ratio": 1.01,
-      "fade": 2
+      "level": 0.6,
+      "fade": 0.2
     },
     {
       "at": "5:15",
       "groups": "D",
-      "stop": true,
+      "stop": "all",
       "fade": 2
     },
     {
@@ -277,7 +314,6 @@
       "play": "monster-growl.wav",
       "loop": false,
       "ratio": 1.01,
-      "spread": 1,
       "level": 0.6,
       "fade": 1
     },
@@ -287,20 +323,20 @@
       "play": "scream.wav",
       "loop": false,
       "ratio": 1,
-      "spread": 1,
       "level": 0.6,
       "fade": 0.1
     },
     {
       "at": "5:30",
       "groups": "A",
+      "sound": "bgm-phase3.wav",
       "level": 0.65,
       "fade": 20
     },
     {
       "at": "5:50",
       "groups": "A",
-      "stop": true,
+      "stop": "bgm-phase3.wav",
       "fade": 10
     },
     {
@@ -314,9 +350,20 @@
     },
     {
       "at": "5:50",
+      "groups": "C",
+      "stop": "footsteps-run.wav",
+      "fade": 5
+    },
+    {
+      "at": "5:50",
       "groups": "D",
-      "stop": true,
+      "stop": "all",
       "fade": 3
+    },
+    {
+      "at": "5:50",
+      "spread": 1.002,
+      "glide": 10
     },
     {
       "at": "6:00",
@@ -324,6 +371,7 @@
       "play": "heavybreath.wav",
       "loop": false,
       "ratio": 1.01,
+      "level": 0.45,
       "fade": 2
     },
     {
@@ -332,13 +380,13 @@
       "play": "cave-monster.wav",
       "loop": false,
       "ratio": 1.01,
-      "spread": 1,
       "level": 0.65,
       "fade": 0.2
     },
     {
       "at": "6:20",
       "groups": "B",
+      "sound": "bgm-phase4.wav",
       "level": 0.7,
       "fade": 25
     },
@@ -346,7 +394,9 @@
       "at": "6:30",
       "groups": "D",
       "play": "monster-footsteps.wav",
+      "loop": true,
       "ratio": 1.01,
+      "level": 0.5,
       "fade": 2
     },
     {
@@ -355,17 +405,19 @@
       "play": "heavybreath.wav",
       "loop": false,
       "ratio": 1.01,
+      "level": 0.45,
       "fade": 2
     },
     {
       "at": "6:50",
       "groups": "C",
-      "stop": true,
+      "stop": "all",
       "fade": 2
     },
     {
       "at": "7:00",
       "groups": "B",
+      "sound": "bgm-phase4.wav",
       "level": 0.8,
       "fade": 20
     },
@@ -375,7 +427,6 @@
       "play": "cave-monster.wav",
       "loop": false,
       "ratio": 1.01,
-      "spread": 1,
       "level": 0.65,
       "fade": 0.2
     },
@@ -385,7 +436,6 @@
       "play": "monster-growl.wav",
       "loop": false,
       "ratio": 1.01,
-      "spread": 1,
       "level": 0.65,
       "fade": 0.5
     },
@@ -393,7 +443,9 @@
       "at": "7:30",
       "groups": "B",
       "play": "dripping-water-in-a-cave.wav",
+      "loop": true,
       "ratio": 1.01,
+      "level": 0.25,
       "fade": 2
     },
     {
@@ -402,26 +454,38 @@
       "play": "heavybreath.wav",
       "loop": false,
       "ratio": 1,
-      "spread": 1,
       "level": 0.42,
       "fade": 0.5
     },
     {
       "at": "7:40",
       "groups": "B",
+      "sound": "bgm-phase4.wav",
       "level": 0.65,
       "fade": 10
     },
     {
       "at": "7:45",
       "groups": "D",
-      "stop": true,
+      "stop": "all",
       "fade": 3
     },
     {
       "at": "7:50",
+      "groups": "C",
+      "stop": "all",
+      "fade": 10
+    },
+    {
+      "at": "7:50",
       "groups": "B",
-      "stop": true,
+      "stop": "bgm-phase4.wav",
+      "fade": 10
+    },
+    {
+      "at": "7:50",
+      "groups": "B",
+      "stop": "dripping-water-in-a-cave.wav",
       "fade": 10
     },
     {
@@ -434,8 +498,14 @@
       "fade": 10
     },
     {
+      "at": "7:50",
+      "spread": 1,
+      "glide": 10
+    },
+    {
       "at": "8:20",
       "groups": "A",
+      "sound": "bgm-phase5.wav",
       "level": 0.4,
       "fade": 25
     },
@@ -443,8 +513,10 @@
       "at": "8:30",
       "groups": "D",
       "play": "Cave-Wind.wav",
-      "ratio": 1.01,
-      "fade": 2
+      "loop": true,
+      "ratio": 1,
+      "level": 0.25,
+      "fade": 5
     },
     {
       "at": "8:40",
@@ -452,13 +524,13 @@
       "play": "riviere-river.wav",
       "loop": true,
       "ratio": 1,
-      "spread": 1,
       "level": 0.35,
       "fade": 8
     },
     {
       "at": "9:00",
       "groups": "A",
+      "sound": "bgm-phase5.wav",
       "level": 0.28,
       "fade": 30
     },
@@ -466,29 +538,26 @@
       "at": "9:15",
       "groups": "D",
       "play": "inhale-exhale.wav",
-      "ratio": 2.5,
       "loop": false,
-      "fade": 3,
-      "glide": 3
+      "ratio": 1,
+      "level": 0.35,
+      "fade": 1,
+      "fadeOut": 2
     },
     {
       "at": "9:30",
       "groups": "CD",
       "play": "Crowd.wav",
       "loop": false,
-      "ratio": 1.01,
-      "fade": 2.5
+      "ratio": 1,
+      "level": 0.45,
+      "fade": 2.5,
+      "fadeOut": 3
     },
     {
       "at": "9:45",
-      "groups": "A",
-      "stop": true,
-      "fade": 15
-    },
-    {
-      "at": "9:45",
-      "groups": "CD",
-      "stop": true,
+      "groups": "all",
+      "stop": "all",
       "fade": 15
     }
   ],
